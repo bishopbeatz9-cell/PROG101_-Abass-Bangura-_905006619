@@ -1,3 +1,4 @@
+[PROG101 Assignment - FUFWARN Flood Warning System.pdf](https://github.com/user-attachments/files/36320999/PROG101.Assignment.-.FUFWARN.Flood.Warning.System.pdf)
             OVERVIEW
 ## Project Title: 
 
@@ -31,6 +32,9 @@ Tiered Emergency Action Execution:
 	If a RED Threat is Verified: The system automatically sets the hardware relay flag (sirenActive = TRUE) to trigger loud physical community alarm sirens, activates a count-controlled FOR loop to broadcast automated emergency evacuation SMS texts to all registered household mobile numbers (subscriberList), and transmits an automated alert API payload to the National Disaster Management Agency (NDMA) command center.
 	If a YELLOW Warning is Verified: It suppresses sirens but dispatches cautionary SMS advisories warning residents to stay alert and secure valuable possessions.
 	If GREEN Status is Maintained: It logs normal operations and quietly continues its monitoring cycle.
+
+
+[Uploading PROG101 Assignment - FUFWARN Flood Warning System.pdf…]()
 
 
 
